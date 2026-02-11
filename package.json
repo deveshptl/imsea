@@ -6,7 +6,7 @@
 		"react": "^16.14.0",
 		"react-dom": "^16.14.0",
 		"react-infinite-scroll-component": "^4.5.3",
-		"react-scripts": "^3.4.4",
+		"react-scripts": "^5.0.1",
 		"uuid": "^3.4.0"
 	},
 	"scripts": {
